@@ -7,7 +7,6 @@ if (!require("pROC")) install.packages("pROC")
 if (!require("dcurves")) install.packages("dcurves")
 if (!require("neuralnet")) install.packages("neuralnet")
 if (!require("lightgbm")) install.packages("lightgbm")
-if (!require("glmnet")) install.packages("glmnet")
 
 # Load all dependent packages
 library(shiny)
@@ -20,7 +19,6 @@ library(caret)
 library(pROC)
 library(dcurves)
 library(neuralnet)
-library(lightgbm)
 library(glmnet)
 
 
@@ -365,4 +363,5 @@ server <- function(input, output) {
 
 
 # 6. Run the App####
+
 shinyApp(ui = ui, server = server)
